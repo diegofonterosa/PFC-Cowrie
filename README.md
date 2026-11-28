@@ -63,24 +63,21 @@ El anteproyecto preveía Oracle Cloud Always Free; se cambió a Hetzner por falt
 
 ```
 PFC-Cowrie/
-├── docs/              # Anteproyecto y memoria del proyecto
-├── scripts/           # Scripts Python de análisis y generación de datos
+├── scripts/           # Scripts Python de análisis y generación de datos de prueba
 ├── config/            # Scripts de despliegue y configuración (Cowrie, SSH, iptables, systemd)
-├── logs/
-│   └── sample/        # Logs de ejemplo para pruebas
 ├── capturas/          # Capturas de pantalla organizadas por fase
 │   ├── fase1-despliegue/
 │   ├── fase2-hardening/
 │   ├── fase3-cowrie/
 │   ├── fase4-captura/
 │   └── fase5-analisis/
-└── graficas/          # Gráficas generadas por el script de análisis
+└── graficas/          # Carpeta de salida de las gráficas (se crea al ejecutar el análisis)
 ```
 
 ## Uso del script de análisis
 
 ```bash
-# Generar datos de ejemplo para pruebas
+# Generar datos de ejemplo para pruebas (crea sample_cowrie.json)
 python3 scripts/generate_sample_logs.py
 
 # Analizar logs (con geolocalización)
